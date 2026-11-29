@@ -141,11 +141,6 @@ El repositorio se organizará en las siguientes áreas:
 ## 11. Integrantes
 
 Universidad Nacional de Colombia  
-Integrantes:
-Jaime Santiago Hernández Barrera
-Francisco Figueroa Cilvera
-Wladimir Julian Revelo Cadena 
-
 Sede Manizales  
 Instrumentación Electrónica
 
