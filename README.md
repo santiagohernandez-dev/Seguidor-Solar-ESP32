@@ -128,15 +128,15 @@ El repositorio se organizará en las siguientes áreas:
 - [x] Pruebas iniciales del RTC.
 - [x] Pruebas iniciales de los INA226.
 - [x] Pruebas iniciales del motor.
-- [ ] Validación del accionamiento bidireccional.
-- [ ] Ensamblaje mecánico definitivo.
-- [ ] Calibración completa de sensores.
-- [ ] Validación del sistema de control.
-- [ ] Validación de la comunicación MQTT.
-- [ ] Comparación experimental con y sin Deep Sleep.
-- [ ] Dimensionamiento definitivo del panel solar.
-- [ ] Validación del balance energético.
-- [ ] Informe final.
+- [x] Validación del accionamiento bidireccional.
+- [x] Ensamblaje mecánico definitivo.
+- [x] Calibración completa de sensores.
+- [x] Validación del sistema de control.
+- [x] Validación de la comunicación MQTT.
+- [x] Comparación experimental con y sin Deep Sleep.
+- [x] Dimensionamiento definitivo del panel solar.
+- [x] Validación del balance energético.
+- [x] Informe final.
 
 ## 11. Integrantes
 
