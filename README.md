@@ -138,11 +138,18 @@ El repositorio se organizará en las siguientes áreas:
 - [x] Validación del balance energético.
 - [x] Informe final.
 
-## 11. Integrantes
+## 11. Integrantes del proyecto
 
-Universidad Nacional de Colombia  
-Sede Manizales  
-Instrumentación Electrónica
+| Integrante |
+|---|
+| Jaime Santiago Hernández Barrera |
+| Francisco Figueroa Cilvera |
+| Wladimir Julian Revelo Cadena |
+
+**Universidad Nacional de Colombia**  
+**Sede:** Manizales  
+**Asignatura:** Instrumentación Electrónica  
+**Año:** 2026
 
 ---
 
