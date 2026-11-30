@@ -143,7 +143,7 @@ El repositorio se organizará en las siguientes áreas:
 | Integrante |
 |---|
 | Jaime Santiago Hernández Barrera |
-| Francisco Figueroa Cilvera |
+| Francisco Figueroa Cervera |
 | Wladimir Julian Revelo Cadena |
 
 **Universidad Nacional de Colombia**  
