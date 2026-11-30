@@ -1,28 +1,76 @@
-11 — Pruebas experimentales
-Proyecto de Instrumentación Electrónica — Seguidor solar mediante modelo astronómico.
-Objetivo
-Comprobar la adquisición de datos, el funcionamiento de los sensores, el accionamiento del motor, el montaje mecánico y la recepción de telemetría en la interfaz web.
-Registro de pruebas
-Prueba	Resultado documentado	Alcance
-Comunicación I2C	AS5600 (0x36), DS3231 (0x68), INA226 (0x44 y 0x45) detectados	Pruebas de banco con ESP32-C6
-AS5600	RAW = 3891; MD = 1, ML = 0, MH = 0	Detección del imán y lectura angular
-DS3231	OSF = 0; lectura del 27/11/2026 a las 18:22:02	Lectura temporal válida, no ensayo de deriva
-INA226	31,62 mA frente a 31,56 mA de referencia; 49,069 mA frente a 48,50 mA	Comparaciones eléctricas consignadas en el informe
-Motorreductor	Aproximadamente 3 vueltas en 2 s (90 rpm)	Ensayo sin carga; no equivale a velocidad con el panel instalado
-Montaje físico	Panel, estructura impresa y motor instalados; electrónica montada en protoboard	Evidencias fotográficas del apartado 13
-Dashboard y MQTT	Captura con tensión, corriente, potencia, energía, ángulo y estado del motor	Evidencia de visualización; no ensayo continuo de disponibilidad
+# 11. Pruebas experimentales
 
+## Objetivo
 
-Comprobación de la conversión angular
-En la captura de la interfaz del 30/11/2026 se observa una lectura RAW de 791 y una referencia de cero de 206 cuentas. La conversión nominal en ese punto es:
+Evaluar el funcionamiento del prototipo de seguimiento solar mediante pruebas de adquisición de datos, medición eléctrica, posicionamiento angular, accionamiento del motor y comunicación inalámbrica.
 
-\(\theta=(791-206)\frac{360^\circ}{4096}=51,42^\circ\)
+## 1. Comunicación y adquisición de datos
 
-El resultado concuerda con los 51,4° mostrados en el dashboard. Esta comparación verifica la coherencia de la conversión digital, no la exactitud angular frente a un patrón independiente.
-Documentación y evidencias
-- [Informe de pruebas experimentales](Informe_Pruebas_Experimentales.pdf): procedimiento, resultados de banco, adquisición eléctrica e incidencias.
-- Apartado 09: calibración de sensores.
-- Apartado 12: implementación del dashboard y MQTT.
-- Apartado 13: fotografías del panel, montaje electrónico y captura de la interfaz.
-Alcance de los resultados
-Las pruebas descritas corresponden a ensayos funcionales de banco e integración del prototipo. Las cifras de dimensionamiento energético no constituyen mediciones de un ensayo completo de 24 horas ni una comparación experimental entre panel fijo y panel con seguimiento. La captura del dashboard indica «Sin datos recientes», por lo que se conserva como evidencia de la interfaz y de una lectura recibida, no de continuidad de la comunicación.
+Se verificó la comunicación mediante el protocolo I2C durante las pruebas iniciales con el ESP32-C6.
+
+| Componente | Dirección I2C | Resultado |
+|---|---|---|
+| INA226 - Panel solar | 0x44 | Detectado correctamente |
+| INA226 - Consumo del sistema | 0x45 | Detectado correctamente |
+| AS5600 | 0x36 | Lectura angular obtenida |
+| RTC DS3231 | 0x68 | Lectura válida de fecha y hora |
+
+## 2. Medición de variables eléctricas
+
+Se realizaron pruebas de medición de corriente mediante los sensores INA226, comparando los resultados obtenidos con valores de referencia.
+
+| Corriente de referencia | Corriente medida | Error relativo |
+|---:|---:|---:|
+| 31,56 mA | 31,62 mA | 0,190 % |
+| 48,50 mA | 49,069 mA | 1,173 % |
+
+Estos resultados corresponden a los puntos experimentales evaluados y permiten verificar el comportamiento de la instrumentación eléctrica.
+
+## 3. Posicionamiento angular
+
+Se comprobó el funcionamiento del sensor magnético AS5600 y la conversión de sus lecturas digitales a grados.
+
+- Resolución digital: 12 bits.
+- Cuentas por revolución: 4096.
+- Resolución angular teórica: 0,0879°.
+- Rango de operación establecido: -50° a +50°.
+- Referencia angular: 0° en la posición horizontal del panel.
+- Umbral de corrección angular: 5°.
+
+## 4. Accionamiento del motor
+
+Se realizaron pruebas de accionamiento del motorreductor JGY-370 mediante señales PWM generadas por el ESP32.
+
+Durante una prueba sin carga, el motor realizó aproximadamente tres revoluciones en dos segundos, obteniendo una velocidad estimada de 90 rpm.
+
+## 5. Validación mecánica
+
+Se verificó el ensamblaje de la estructura fabricada mediante impresión 3D, la instalación del motorreductor, el montaje del panel solar y la ubicación del sensor angular.
+
+## 6. Comunicación MQTT y dashboard
+
+Se implementó una interfaz web para visualizar las variables adquiridas por el sistema mediante el protocolo MQTT y el broker EMQX.
+
+La interfaz permite monitorizar:
+
+- Tensión y corriente.
+- Potencia instantánea y potencia media.
+- Energía generada por el panel solar.
+- Energía consumida por el sistema.
+- Balance energético.
+- Posición angular del panel.
+- Estado del motor.
+- Historial de mediciones.
+- Exportación de datos en formato CSV.
+
+## 7. Resultados experimentales
+
+Las pruebas realizadas permitieron verificar la adquisición de señales, la comunicación con los sensores, la medición de variables eléctricas, el posicionamiento angular, el accionamiento del motor y la visualización de datos mediante la interfaz web.
+
+Los resultados constituyen una validación funcional inicial del prototipo. La evaluación definitiva del balance energético requiere mediciones durante periodos prolongados de operación.
+
+## Documentación
+
+[Informe de pruebas experimentales (PDF)](./Informe_Pruebas_Experimentales.pdf)
+
+Las fotografías del montaje y las capturas del dashboard se encuentran en el apartado 13 — Evidencias y resultados del repositorio.
