@@ -1,34 +1,14 @@
-# 12. Dashboard y comunicación MQTT
+Interfaz web del seguidor solar para visualizar las mediciones del ESP32 DevKit V1 a través de MQTT y el broker EMQX.
+Acceso
+[Descargar archivo HTML del dashboard](./index.html). Abrir el archivo en un navegador con conexión a internet.
+Funcionalidades
+- Tensión, corriente, potencia y energía de las ramas del panel (INA226 0x44) y del sistema (INA226 0x45).
+- Posición angular del AS5600 y estado del motor JGY-370.
+- Balance energético, historial de hasta 45 minutos y exportación CSV.
+- Recepción MQTT mediante WebSocket seguro (WSS), con perfiles de telemetría de 1 o 60 segundos.
+La interfaz funciona en modo de monitorización remota y requiere que el ESP32 o el puente del PC publique telemetría compatible. Si no hay datos recientes, el dashboard informa su estado. La referencia angular visual puede ajustarse localmente en el navegador.
+Comunicación
+ESP32 / puente del PC → broker EMQX → dashboard web.
 
-## Descripción
-
-Esta sección documenta la implementación del sistema de monitoreo y comunicación inalámbrica del seguidor solar mediante el ESP32-C6, Wi-Fi y el protocolo MQTT.
-
-El dashboard tiene como finalidad visualizar las variables del sistema, facilitar el seguimiento de su comportamiento y analizar su desempeño energético.
-
-## Variables de monitoreo
-
-- Fecha y hora.
-- Elevación y azimut solar.
-- Posición angular deseada.
-- Posición angular real.
-- Error de posicionamiento.
-- Tensión y corriente del panel fotovoltaico.
-- Tensión y corriente del sistema.
-- Potencia instantánea.
-- Energía generada y consumida.
-- Estado del motor.
-- Estado de funcionamiento del sistema.
-- Balance energético.
-
-## Contenido de la sección
-
-- Arquitectura de comunicación MQTT.
-- Configuración del sistema de monitoreo.
-- Código fuente del dashboard.
-- Visualización de variables en tiempo real.
-- Registro histórico de mediciones.
-- Evidencias del funcionamiento de la interfaz.
-
-Las credenciales de conexión se mantienen fuera del repositorio público.
+El broker de pruebas es público; no debe utilizarse para transmitir datos sensibles ni como canal de control remoto de producción.
 
