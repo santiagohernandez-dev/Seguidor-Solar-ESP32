@@ -437,7 +437,7 @@ La calidad de las mediciones deberá comprobarse mediante procedimientos de cali
 **Integrantes:**
 
 - Jaime Santiago Hernández Barrera.
-- Francisco Figueroa Cilvera.
+- Francisco Figueroa Cervera.
 - Wladimir Julian Revelo Cadena.
 
 **Año:** 2026.
