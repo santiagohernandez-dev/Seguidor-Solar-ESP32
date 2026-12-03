@@ -271,7 +271,7 @@ Los resultados experimentales deberán conservarse junto con las condiciones de 
 **Integrantes:**
 
 - Jaime Santiago Hernández Barrera.
-- Francisco Figueroa Cilvera.
+- Francisco Figueroa Cervera.
 - Wladimir Julian Revelo Cadena.
 
 **Año:** 2026.
