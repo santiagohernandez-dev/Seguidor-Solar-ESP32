@@ -354,7 +354,7 @@ La ventaja energética esperada deberá confirmarse mediante mediciones experime
 **Integrantes:**
 
 - Jaime Santiago Hernández Barrera.
-- Francisco Figueroa Cilvera.
+- Francisco Figueroa Cervera.
 - Wladimir Julian Revelo Cadena.
 
 **Año:** 2026.
