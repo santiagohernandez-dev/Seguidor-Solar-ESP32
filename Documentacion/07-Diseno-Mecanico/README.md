@@ -114,7 +114,7 @@ Se conserva la versión fabricada del diseño, evitando incorporar modelos preli
 **Integrantes:**
 
 - Jaime Santiago Hernández Barrera.
-- Francisco Figueroa Cilvera.
+- Francisco Figueroa Cervera.
 - Wladimir Julian Revelo Cadena.
 
 **Año:** 2026.
