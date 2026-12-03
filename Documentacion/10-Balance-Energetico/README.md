@@ -261,7 +261,7 @@ La evaluación del balance energético permite establecer las condiciones necesa
 **Integrantes:**
 
 - Jaime Santiago Hernández Barrera.
-- Francisco Figueroa Cilvera.
+- Francisco Figueroa Cervera.
 - Wladimir Julian Revelo Cadena.
 
 **Año:** 2026.
