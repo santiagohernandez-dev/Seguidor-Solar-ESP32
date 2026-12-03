@@ -479,7 +479,7 @@ El objetivo final es comprobar que la energía adicional obtenida mediante el se
 **Integrantes:**
 
 - Jaime Santiago Hernández Barrera.
-- Francisco Figueroa Cilvera.
+- Francisco Figueroa Cervera.
 - Wladimir Julian Revelo Cadena.
 
 **Año:** 2026.
