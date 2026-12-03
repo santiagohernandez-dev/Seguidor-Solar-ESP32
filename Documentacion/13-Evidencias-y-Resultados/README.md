@@ -42,7 +42,7 @@ Las evidencias y los resultados experimentales permiten evaluar el cumplimiento 
 **Integrantes:**
 
 - Jaime Santiago Hernández Barrera.
-- Francisco Figueroa Cilvera.
+- Francisco Figueroa .
 - Wladimir Julian Revelo Cadena.
 
 **Año:** 2026.
